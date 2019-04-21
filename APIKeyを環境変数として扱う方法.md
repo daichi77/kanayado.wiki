@@ -18,4 +18,9 @@ npm install
 npm install react-navigation@^3.0.0
 ```
 
+### yarn install
+yarnを使用する場合は、node_modulesディレクトリとyarn.lockを削除し、以下を実行。ここで、package-lock.jsonがあると警告されるため、消したほうがいいかもしれない。消さなくても動く。
 
+```
+yarn install --ignore-engines
+```
